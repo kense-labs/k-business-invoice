@@ -1,6 +1,6 @@
 # k-business-invoice
 
-K1883 · 发票文档模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1883 · 发票文档模型 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 发票文档金额汇总模型，校验小计、折扣不超过小计与万分比税率 (0..5000 bps)，保证实付总额非负守恒。
 
@@ -11,7 +11,7 @@ K1883 · 发票文档模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import business_invoice;`：
 
 ```sh
-k add kense-labs/k-business-invoice --version "^0.1.0"
+k add kense-labs/k-business-invoice --version "^0.1.1"
 k lock
 k audit
 ```
