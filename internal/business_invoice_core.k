@@ -1,4 +1,4 @@
-namespace core;
+namespace business_invoice_core;
 
 import std;
 
