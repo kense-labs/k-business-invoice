@@ -12,13 +12,13 @@ struct InvoiceDoc {
     grand_total: i64  = 0,
 }
 
-fn invoice_diagnostic(rc: i64) -> const u8[:] {
+inline fn invoice_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_subtotal_or_discount"; }
     return "tax_rate_out_of_range";
 }
 
-fn render_invoice(subtotal: i64, discount: i64, tax_bps: i64) -> InvoiceDoc {
+inline fn render_invoice(subtotal: i64, discount: i64, tax_bps: i64) -> InvoiceDoc {
     if subtotal <= 0 || discount < 0 || discount > subtotal {
         return InvoiceDoc { ok: false, rc: 1, .. };
     }
